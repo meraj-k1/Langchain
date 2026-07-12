@@ -7,5 +7,5 @@ llm = GoogleGenerativeAI(
     model = "gemini-3.5-flash"
 )
 
-result = llm.invoke("What is the largest divison in bangladesh")
+result = llm.invoke("What is the largest sea beach?")
 print(result)
